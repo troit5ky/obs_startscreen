@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@200..700&display=swap');
+
+body {
+    height: 100%;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: "Yanone Kaffeesatz", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+#title {
+    color: #79e440;
+    position: absolute;
+    z-index: 999;
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: black 3px 3px 6px;
+    animation-name: title;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+#maingif {
+    height: 97vh;
+    z-index: -999;
+}
+
+@keyframes title {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
